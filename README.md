@@ -59,11 +59,7 @@
 | **[Interview Trainer — голосовой тренажёр собеседований](https://github.com/konicaRu/sobes_voice)**<br>Задаёт вопрос голосом, распознаёт ответ, локальная LLM разбирает его по шкале 1–5. Оценку и итоговые цифры считает код, а не модель, — защита от галлюцинаций и завышенных оценок. Работает офлайн на RTX 3060.<br>**Стек:** Python · GigaAM · Silero · Qwen2.5 · LM Studio |
 | **[Telegram-бот напоминаний — голосом и текстом](https://github.com/konicaRu/tg_reminder_bot)**<br>Пишешь или наговариваешь «завтра в 11 встреча» — в нужное время приходит сообщение. Голос распознаёт Whisper, простые фразы разбирают правила, сложные даты — LLM. Serverless, на бесплатных тарифах.<br>**Стек:** Deno / TypeScript · Supabase · Groq Whisper |
 | **[F1 Predict — лига прогнозов на Формулу-1](https://github.com/konicaRu/f1-predict)**<br>Закрытая лига: участники прогнозируют гонки, система считает очки и шлёт уведомления в Telegram. Авторизация и права доступа на уровне базы, автоматизация через CI/CD.<br>**Стек:** React · Supabase (Postgres, Auth, RLS) · GitHub Actions |
-
-### Ещё небольшие инструменты
-
-| Проект |
-| --- |
+| <p align="center"><b>Ещё небольшие инструменты</b></p> |
 | **[Biathlon TV — расписание трансляций биатлона](https://github.com/konicaRu/tv_program_match)**<br>Собирает телепрограмму, обновляется дважды в день. [Открыть демо](https://konicaru.github.io/tv_program_match/) |
 | **[A3 PDF Markdown — документы в Markdown](https://github.com/konicaRu/a3_pdf_markdown)**<br>Пакетная конвертация PDF, DOCX, PPTX, XLSX с OCR и vision-моделью для схем. |
 | **[Cover Letter Prompt — промпт, который учится на замечаниях](https://github.com/konicaRu/cover-letter-prompt)**<br>Каждое замечание к письму превращается в атомарное правило промпта. |
