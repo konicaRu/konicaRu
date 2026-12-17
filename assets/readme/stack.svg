@@ -1,29 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150"
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300"
      role="img" aria-labelledby="st-title st-desc"
      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
   <title id="st-title">Стек</title>
-  <desc id="st-desc">Данные и методы: Python, pandas, scikit-learn, SQL, A/B-тесты, RFM, когорты, юнит-экономика. BI: Power BI (DAX), Grafana, Redash, DataLens, plotly. AI и агенты: RAG, Ragas, LM Studio, Qwen, Claude Code, Codex, MCP.</desc>
+  <desc id="st-desc">SQL: PostgreSQL, MySQL, ClickHouse. Excel и BI: Excel, Power BI (DAX), DataLens, Grafana, Redash. Python: pandas, numpy, scikit-learn, statsmodels, plotly. Методы: A/B-тесты, RFM, когорты, юнит-экономика, финмодели. AI и LLM: RAG, локальные LLM (Qwen), LLM-разметка текстов. ИИ-агенты: Claude Code, Codex, MCP.</desc>
 
-  <rect width="1200" height="150" rx="24" fill="#0B0F19"/>
+  <rect width="1200" height="300" rx="24" fill="#0B0F19"/>
+
+  <text x="64" y="58" font-size="26" font-weight="700" fill="#F5F7FA">Стек</text>
+  <line x1="64" y1="78" x2="1136" y2="78" stroke="#22303F"/>
 
   <g font-size="19" fill="#F5F7FA">
-    <g transform="translate(64 0)">
-      <rect x="0" y="34" width="4" height="84" rx="2" fill="#5EEAD4"/>
-      <text x="20" y="50" font-size="15" letter-spacing="2" fill="#9AA5B1">ДАННЫЕ И МЕТОДЫ</text>
-      <text x="20" y="82">Python · pandas · scikit-learn · SQL</text>
-      <text x="20" y="110">A/B-тесты · RFM · когорты · юнит-экономика</text>
+    <g transform="translate(64 104)">
+      <rect x="0" y="0" width="4" height="70" rx="2" fill="#5EEAD4"/>
+      <text x="18" y="16" font-size="14" letter-spacing="2" fill="#9AA5B1">SQL</text>
+      <text x="18" y="44" font-weight="700">PostgreSQL · MySQL</text>
+      <text x="18" y="68" font-weight="700">ClickHouse</text>
     </g>
-    <g transform="translate(530 0)">
-      <rect x="0" y="34" width="4" height="84" rx="2" fill="#5EEAD4"/>
-      <text x="20" y="50" font-size="15" letter-spacing="2" fill="#9AA5B1">BI И ВИЗУАЛИЗАЦИЯ</text>
-      <text x="20" y="82">Power BI (DAX) · Grafana</text>
-      <text x="20" y="110">Redash · DataLens · plotly</text>
+    <g transform="translate(424 104)">
+      <rect x="0" y="0" width="4" height="70" rx="2" fill="#5EEAD4"/>
+      <text x="18" y="16" font-size="14" letter-spacing="2" fill="#9AA5B1">EXCEL И BI</text>
+      <text x="18" y="44" font-weight="700">Excel · Power BI (DAX)</text>
+      <text x="18" y="68">DataLens · Grafana · Redash</text>
     </g>
-    <g transform="translate(840 0)">
-      <rect x="0" y="34" width="4" height="84" rx="2" fill="#A5B4FC"/>
-      <text x="20" y="50" font-size="15" letter-spacing="2" fill="#9AA5B1">AI И АГЕНТЫ</text>
-      <text x="20" y="82">RAG · Ragas · LM Studio / Qwen</text>
-      <text x="20" y="110">Claude Code · Codex · MCP</text>
+    <g transform="translate(804 104)">
+      <rect x="0" y="0" width="4" height="70" rx="2" fill="#5EEAD4"/>
+      <text x="18" y="16" font-size="14" letter-spacing="2" fill="#9AA5B1">PYTHON</text>
+      <text x="18" y="44">pandas · numpy · scikit-learn</text>
+      <text x="18" y="68">statsmodels · plotly</text>
+    </g>
+
+    <g transform="translate(64 200)">
+      <rect x="0" y="0" width="4" height="70" rx="2" fill="#5EEAD4"/>
+      <text x="18" y="16" font-size="14" letter-spacing="2" fill="#9AA5B1">МЕТОДЫ</text>
+      <text x="18" y="44">A/B-тесты · RFM · когорты</text>
+      <text x="18" y="68">юнит-экономика · финмодели</text>
+    </g>
+    <g transform="translate(424 200)">
+      <rect x="0" y="0" width="4" height="70" rx="2" fill="#A5B4FC"/>
+      <text x="18" y="16" font-size="14" letter-spacing="2" fill="#9AA5B1">AI И LLM</text>
+      <text x="18" y="44">RAG · локальные LLM (Qwen)</text>
+      <text x="18" y="68">LLM-разметка текстов</text>
+    </g>
+    <g transform="translate(804 200)">
+      <rect x="0" y="0" width="4" height="70" rx="2" fill="#A5B4FC"/>
+      <text x="18" y="16" font-size="14" letter-spacing="2" fill="#9AA5B1">ИИ-АГЕНТЫ</text>
+      <text x="18" y="44">Claude Code · Codex</text>
+      <text x="18" y="68">MCP</text>
     </g>
   </g>
 </svg>

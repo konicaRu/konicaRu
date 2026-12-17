@@ -5,7 +5,7 @@
 
 <p align="center">
   <img src="./assets/readme/stack.svg" width="100%"
-       alt="Стек. Данные и методы: Python, pandas, scikit-learn, SQL, A/B-тесты, RFM, когорты, юнит-экономика. BI: Power BI (DAX), Grafana, Redash, DataLens, plotly. AI и агенты: RAG, Ragas, LM Studio / Qwen, Claude Code, Codex, MCP.">
+       alt="Стек. SQL: PostgreSQL, MySQL, ClickHouse. Excel и BI: Excel, Power BI (DAX), DataLens, Grafana, Redash. Python: pandas, numpy, scikit-learn, statsmodels, plotly. Методы: A/B-тесты, RFM, когорты, юнит-экономика, финмодели. AI и LLM: RAG, локальные LLM (Qwen), LLM-разметка текстов. ИИ-агенты: Claude Code, Codex, MCP.">
 </p>
 
 <p align="center">
@@ -16,16 +16,16 @@
 
 <p align="center">
   <img src="./assets/readme/overview.svg" width="100%"
-       alt="Бизнес-результаты: +10% конверсии в оплату, +6% конверсии, ~9% сегмента «на грани оттока» вернули к активности, −18% негативных отзывов о поиске, +8% выручки за квартал. Строю с ИИ-агентами: Vacancy Digest, Local RAG, RAG Testing, Interview Trainer, AI Agent Router.">
+       alt="Бизнес-результаты: +10% конверсии в оплату, +6% конверсии, ~9% сегмента «на грани оттока» вернули к активности, −18% негативных отзывов о поиске, +8% выручки за квартал. Строю с ИИ-агентами: Vacancy Digest, Local RAG, Interview Trainer, Telegram-бот напоминаний, F1 Predict.">
 </p>
 
 <p align="center">
   <b>Проекты:</b>
   <a href="https://github.com/konicaRu/vacancy-digest">Vacancy Digest</a> ·
   <a href="https://github.com/konicaRu/a3_product_759_RAG_public">Local RAG</a> ·
-  <a href="https://github.com/konicaRu/rag_testing">RAG Testing</a> ·
   <a href="https://github.com/konicaRu/sobes_voice">Interview Trainer</a> ·
-  <a href="https://github.com/konicaRu/ai_agent_router">AI Agent Router</a>
+  <a href="https://github.com/konicaRu/tg_reminder_bot">Telegram-бот напоминаний</a> ·
+  <a href="https://github.com/konicaRu/f1-predict">F1 Predict</a>
   <br>
   <b>Кейсы с цифрами:</b> <a href="CASES.md">CASES.md</a>
 </p>
@@ -58,9 +58,7 @@
 | --- | --- | --- |
 | [Vacancy Digest](https://github.com/konicaRu/vacancy-digest) | Ежедневный пайплайн данных: 25+ источников (Telegram-каналы, карьерные сайты, агрегаторы, LinkedIn) → нормализация → дедупликация → отбор по правилам и локальной LLM → письмо утром и вечером. История в SQLite, 295 автотестов | Python · SQLite · Playwright · LM Studio |
 | [Local RAG Pipeline](https://github.com/konicaRu/a3_product_759_RAG_public) | Поиск по внутренней технической документации: двухэтапный скоринг (embeddings + LLM-оценка), реранкер, память диалога, ни одного внешнего API-вызова. ~1300 документов, ответ за 5–20 сек. Анонимизированная демо-версия рабочего проекта | Python · FastAPI · bge-m3 · Qwen2.5 · llama-cpp-python |
-| [RAG Testing](https://github.com/konicaRu/rag_testing) | Независимая оценка качества того же RAG: Golden Dataset через граф знаний и синтезаторы Ragas, адаптация промптов на русский, ручное утверждение вопросов | Python · Ragas · Jupyter · LM Studio |
 | [Interview Trainer](https://github.com/konicaRu/sobes_voice) | Вопрос звучит вслух, ответ распознаётся, локальная LLM разбирает его по шкале 1–5. Оценку и итоговые цифры считает код, а не модель — защита от галлюцинаций. Работает офлайн на RTX 3060 | Python · GigaAM · Silero · Qwen2.5 · LM Studio |
-| [AI Agent Router](https://github.com/konicaRu/ai_agent_router) | Правила + классификатор на локальной Qwen решают, кому отдать задачу — локальной модели, подписочному Codex или на диагностику; JSON с причиной решения, эскалации, бенчмарк точности | Python · uv · LM Studio · MCP · Kilo |
 | [F1 Predict](https://github.com/konicaRu/f1-predict) | Закрытая лига прогнозов на гонки Формулы-1: расчёт очков, CI/CD, уведомления в Telegram | React · Supabase (Postgres, Auth, RLS) · GitHub Actions |
 | [Biathlon TV](https://github.com/konicaRu/tv_program_match) · [демо](https://konicaru.github.io/tv_program_match/) | Расписание трансляций биатлона: сбор телепрограмм, автообновление дважды в день, мобильное приложение | Python · GitHub Actions · GitHub Pages · Playwright |
 | [Telegram-бот напоминаний](https://github.com/konicaRu/tg_reminder_bot) | «Завтра в 11 встреча» текстом или голосом → напоминание в нужное время; правила + LLM-fallback | Deno/TypeScript · Supabase · Groq Whisper |

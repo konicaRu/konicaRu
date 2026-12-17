@@ -2,7 +2,7 @@
      role="img" aria-labelledby="ov-title ov-desc"
      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
   <title id="ov-title">Бизнес-результаты и проекты с ИИ-агентами</title>
-  <desc id="ov-desc">Слева пять результатов аналитики: +10% конверсии в оплату, +6% конверсии, ~9% сегмента «на грани оттока» вернули к активности, −18% негативных отзывов о поиске, +8% выручки за квартал. Справа пять проектов, собранных с ИИ-агентами: Vacancy Digest, Local RAG, RAG Testing, Interview Trainer, AI Agent Router.</desc>
+  <desc id="ov-desc">Слева пять результатов аналитики: +10% конверсии в оплату, +6% конверсии, ~9% сегмента «на грани оттока» вернули к активности, −18% негативных отзывов о поиске, +8% выручки за квартал. Справа пять проектов, собранных с ИИ-агентами: Vacancy Digest, Local RAG, Interview Trainer, Telegram-бот напоминаний, F1 Predict.</desc>
 
   <rect width="1200" height="560" rx="24" fill="#0B0F19"/>
 
@@ -63,25 +63,25 @@
       <rect x="28" y="195" width="8" height="8" rx="2" fill="#A5B4FC"/>
       <text x="48" y="204">Local RAG</text>
       <rect x="28" y="271" width="8" height="8" rx="2" fill="#A5B4FC"/>
-      <text x="48" y="280">RAG Testing</text>
+      <text x="48" y="280">Interview Trainer</text>
       <rect x="28" y="347" width="8" height="8" rx="2" fill="#A5B4FC"/>
-      <text x="48" y="356">Interview Trainer</text>
+      <text x="48" y="356">Telegram-бот напоминаний</text>
       <rect x="28" y="423" width="8" height="8" rx="2" fill="#A5B4FC"/>
-      <text x="48" y="432">AI Agent Router</text>
+      <text x="48" y="432">F1 Predict</text>
     </g>
     <g font-size="15" fill="#7C8794" text-anchor="end">
       <text x="520" y="128">Python · SQLite</text>
       <text x="520" y="204">FastAPI · Qwen</text>
-      <text x="520" y="280">Ragas · Jupyter</text>
-      <text x="520" y="356">GigaAM · Qwen</text>
-      <text x="520" y="432">MCP · Codex</text>
+      <text x="520" y="280">GigaAM · Qwen</text>
+      <text x="520" y="356">Deno · Whisper</text>
+      <text x="520" y="432">React · Supabase</text>
     </g>
     <g font-size="16" fill="#9AA5B1">
       <text x="48" y="154">25+ источников → отбор LLM → письмо дважды в день</text>
       <text x="48" y="230">поиск по ~1300 документам, полностью локально</text>
-      <text x="48" y="306">измеряю качество RAG на Golden Dataset</text>
-      <text x="48" y="382">голосовой тренажёр собеседований, офлайн</text>
-      <text x="48" y="458">раздаёт задачи локальной LLM и Codex</text>
+      <text x="48" y="306">голосовой тренажёр собеседований, офлайн</text>
+      <text x="48" y="382">голос или текст → напоминание, LLM разбирает даты</text>
+      <text x="48" y="458">лига прогнозов Формулы-1: очки, CI/CD, Telegram</text>
     </g>
   </g>
 </svg>
