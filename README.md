@@ -1,65 +1,67 @@
 <p align="center">
   <img src="./assets/readme/hero.svg" width="100%"
-       alt="Дмитрий Кочетов — продуктовый аналитик и аналитик данных. От гипотезы до продакшена: A/B-тесты, продуктовые метрики, BI, RAG/LLM. В активном поиске работы. +10% конверсии в оплату, −18% негативных обращений, +8% выручки за квартал.">
+       alt="Дмитрий Кочетов — продуктовый аналитик и аналитик данных. От гипотезы до продакшена: A/B-тесты, продуктовые метрики, BI, RAG/LLM. В активном поиске работы. +10% конверсии в оплату, −18% негативных отзывов о поиске, +8% выручки за квартал.">
 </p>
 
-## Ключевые кейсы
+<p align="center">
+  <img src="./assets/readme/stack.svg" width="100%"
+       alt="Стек. Данные и методы: Python, pandas, scikit-learn, SQL, A/B-тесты, RFM, когорты, юнит-экономика. BI: Power BI (DAX), Grafana, Redash, DataLens, plotly. AI и агенты: RAG, Ragas, LM Studio / Qwen, Claude Code, Codex, MCP.">
+</p>
 
-Развёрнутые версии — с контекстом, гипотезой и ходом решения — в [CASES.md](CASES.md).
+<p align="center">
+  <a href="mailto:dimkochetow@gmail.com"><img src="https://img.shields.io/badge/Email-dimkochetow%40gmail.com-555?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://t.me/konica_f1"><img src="https://img.shields.io/badge/Telegram-konica__f1-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://www.linkedin.com/in/dimkochetov/"><img src="https://img.shields.io/badge/LinkedIn-dimkochetov-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+<p align="center">
+  <img src="./assets/readme/overview.svg" width="100%"
+       alt="Бизнес-результаты: +10% конверсии в оплату, +6% конверсии, ~9% сегмента «на грани оттока» вернули к активности, −18% негативных отзывов о поиске, +8% выручки за квартал. Строю с ИИ-агентами: Vacancy Digest, Local RAG, RAG Testing, Interview Trainer, AI Agent Router.">
+</p>
+
+<p align="center">
+  <b>Проекты:</b>
+  <a href="https://github.com/konicaRu/vacancy-digest">Vacancy Digest</a> ·
+  <a href="https://github.com/konicaRu/a3_product_759_RAG_public">Local RAG</a> ·
+  <a href="https://github.com/konicaRu/rag_testing">RAG Testing</a> ·
+  <a href="https://github.com/konicaRu/sobes_voice">Interview Trainer</a> ·
+  <a href="https://github.com/konicaRu/ai_agent_router">AI Agent Router</a>
+  <br>
+  <b>Кейсы с цифрами:</b> <a href="CASES.md">CASES.md</a>
+</p>
+
+<details>
+<summary><b>Все кейсы подробнее</b> — задача, решение, результат</summary>
+<br>
 
 | Задача | Результат |     |
 | --- | --- | --- |
 | A/B-тест напоминаний о долге: сегментировал должников по глубине просрочки и поведению, гипотеза — часть просто забывчивы | Конверсия в оплату **+10%**, легло в основу запуска продукта | [подробнее →](CASES.md#case-1) |
-| ABCD-тест новых страниц каталога поставщика | Конверсия в оплату **+6%**, путь до оплаты короче на 2 дня — раскатили на всю аудиторию | [подробнее →](CASES.md#case-2) |
-| RFM-сегментация базы + точечные коммуникации по сегменту «на грани оттока» | Отток **−4,5%** | [подробнее →](CASES.md#case-3) |
-| LLM-разметка тональности и тем обращений клиентов, топ-3 проблемы вынесены в разработку | Доля негативных обращений **−18%** | [подробнее →](CASES.md#case-4) |
+| ABCD-тест новых страниц поставщика (тест командный, мой вклад — анализ и мониторинг) | Конверсия в оплату **+6%**, путь до оплаты короче на 2 дня — раскатили на всю аудиторию | [подробнее →](CASES.md#case-2) |
+| RFM-сегментация поставщиков (5 сегментов) + точечные коммуникации по сегменту «на грани оттока» — 12% базы | Около **9%** сегмента вернулись к активности за квартал | [подробнее →](CASES.md#case-3) |
+| LLM-разметка тональности и тем 36 тыс. отзывов о поиске, топ-3 жалобы переданы в разработку | Доля негативных отзывов **−18%** за квартал после доработок | [подробнее →](CASES.md#case-4) |
 | Финмодель нового тарифа на статистике оплат за 2 года | Прогноз **+10%** выручки за квартал, факт — **+8%** | [подробнее →](CASES.md#case-5) |
-| Локальная RAG-система по базе знаний компании: Confluence → эмбеддинги → LLM с ссылками на источники | Быстрее онбординг и поиск информации внутри команды | [подробнее →](CASES.md#case-6) |
-| Карта поставщиков по регионам + ML-прогноз потенциала подключений | Выявлены регионы с потенциалом прироста прибыли на **15–20%** | [подробнее →](CASES.md#case-7) |
+| Локальная RAG-система по базе знаний компании: Confluence → эмбеддинги → LLM с ссылками на источники | Прототип, пилот на ~50 коллег: быстрее онбординг и поиск информации | [подробнее →](CASES.md#case-6) |
+| Карта поставщиков по регионам + ML-прогноз потенциала подключений | 10 регионов с высоким потенциалом: по предварительной оценке до **15–20%** прироста валовой прибыли | [подробнее →](CASES.md#case-7) |
 
----
+Опыт: банковская аналитика (Power BI/DAX, KPI в реальном времени), продуктовая аналитика B2B-платформы (A/B-тесты, RFM, когорты, финмодели тарифов), финтех (юнит-экономика, geo-аналитика, ML-прогноз потенциала).
 
-## Обо мне
-
-Прохожу путь от гипотезы до продакшена: A/B-тесты, сегментация, юнит-экономика, дерево продуктовых метрик, BI-дашборды. В последний год добавил к этому прикладной AI — собираю RAG-системы и LLM-инструменты, которые автоматизируют рутину аналитика и продуктовой команды.
-
-Работал на стыке банковской аналитики (Power BI/DAX, KPI в реальном времени), продуктовой аналитики B2B-платформы (A/B-тесты, RFM, когорты, финмодели тарифов) и финтеха (юнит-экономика, geo-аналитика, ML-прогноз потенциала).
-
----
-
-## Стек
-
-**[Данные](#проекты):** Python (pandas, numpy, scikit-learn, statsmodels) · SQL
-
-**[BI / визуализация](#проекты):** Power BI (DAX, Power Query) · Grafana · Redash · DataLens · matplotlib · plotly
-
-**[Методы](#проекты):** A/B-тесты · RFM-сегментация · когортный анализ · кластеризация (k-means) · юнит-экономика · финмоделирование
-
-**AI / LLM:** [RAG-системы](https://github.com/konicaRu/a3_product_759_RAG_public) · [оценка качества RAG (Ragas)](https://github.com/konicaRu/rag_testing) · промпт-инжиниринг · применение LLM в NLP-задачах (тональность, детект паттернов в тексте) · локальные LLM (LM Studio, Qwen)
-
-**ИИ-агенты в работе:** Claude Code · Codex · MCP · [маршрутизация задач между агентами](https://github.com/konicaRu/ai_agent_router)
-
----
-
-## Проекты
-
-Рабочие инструменты, которые я проектирую и довожу до продакшена вместе с ИИ-агентами (Claude Code, Codex): ставлю задачу, задаю критерии готовности, проверяю результат тестами и метриками.
-
-| Проект | Описание | Стек | Ссылка |
-| --- | --- | --- | --- |
-| **Vacancy Digest** | Ежедневный пайплайн данных: 25+ источников (Telegram-каналы, карьерные сайты, агрегаторы, LinkedIn) → нормализация → дедупликация → отбор по правилам и локальной LLM → письмо утром и вечером. История в SQLite, отметка «откликнулся» прямо из письма, 295 автотестов | Python · SQLite · Playwright · LM Studio | [репозиторий](https://github.com/konicaRu/vacancy-digest) |
-| **Local RAG Pipeline** | RAG-система для поиска по внутренней технической документации: двухэтапный скоринг (embeddings + LLM-оценка), реранкер, память диалога — полностью локально, ни одного внешнего API-вызова. В проде на реальной базе — ~1300 документов, ответ за 5–20 сек. Анонимизированная демо-версия рабочего проекта | Python · FastAPI · bge-m3 · Qwen2.5 · llama-cpp-python | [репозиторий](https://github.com/konicaRu/a3_product_759_RAG_public) |
-| **RAG Testing** | Независимая оценка качества того же RAG: Golden Dataset через граф знаний и синтезаторы Ragas, адаптация промптов на русский, ручное утверждение вопросов — чтобы качество ответов измерялось, а не оценивалось «на глаз» | Python · Ragas · Jupyter · LM Studio | [репозиторий](https://github.com/konicaRu/rag_testing) |
-| **Interview Trainer** | Голосовой тренажёр собеседований: вопрос звучит вслух, ответ распознаётся, локальная LLM разбирает его по шкале 1–5. Оценку и итоговые цифры считает код, а не модель — защита от галлюцинаций и завышенных оценок. Всё работает офлайн на RTX 3060 | Python · GigaAM · Silero · Qwen2.5 · LM Studio | [репозиторий](https://github.com/konicaRu/sobes_voice) |
-| **AI Agent Router** | Маршрутизатор задач между ИИ-агентами: правила + классификатор на локальной Qwen решают, кому отдать задачу — локальной модели, подписочному Codex или на диагностику; JSON с причиной решения, эскалации, бенчмарк точности маршрутизации | Python · uv · LM Studio · MCP · Kilo | [репозиторий](https://github.com/konicaRu/ai_agent_router) |
-| **F1 Predict** | Закрытая лига прогнозов на гонки Формулы-1: расчёт очков, автоматизация через CI/CD, уведомления в Telegram | React · Supabase (Postgres, Auth, RLS) · GitHub Actions | [репозиторий](https://github.com/konicaRu/f1-predict) |
+</details>
 
 <details>
-<summary><b>Ещё сделано с ИИ-агентами</b> — небольшие инструменты, доведённые до ежедневного использования</summary>
+<summary><b>Все проекты подробнее</b> — что делает, как устроено, на чём</summary>
 <br>
 
-| Проект | Что делает | Стек |
+Ставлю задачу ИИ-агентам (Claude Code, Codex), задаю критерии готовности и проверяю результат тестами и метриками.
+
+| Проект | Описание | Стек |
 | --- | --- | --- |
+| [Vacancy Digest](https://github.com/konicaRu/vacancy-digest) | Ежедневный пайплайн данных: 25+ источников (Telegram-каналы, карьерные сайты, агрегаторы, LinkedIn) → нормализация → дедупликация → отбор по правилам и локальной LLM → письмо утром и вечером. История в SQLite, 295 автотестов | Python · SQLite · Playwright · LM Studio |
+| [Local RAG Pipeline](https://github.com/konicaRu/a3_product_759_RAG_public) | Поиск по внутренней технической документации: двухэтапный скоринг (embeddings + LLM-оценка), реранкер, память диалога, ни одного внешнего API-вызова. ~1300 документов, ответ за 5–20 сек. Анонимизированная демо-версия рабочего проекта | Python · FastAPI · bge-m3 · Qwen2.5 · llama-cpp-python |
+| [RAG Testing](https://github.com/konicaRu/rag_testing) | Независимая оценка качества того же RAG: Golden Dataset через граф знаний и синтезаторы Ragas, адаптация промптов на русский, ручное утверждение вопросов | Python · Ragas · Jupyter · LM Studio |
+| [Interview Trainer](https://github.com/konicaRu/sobes_voice) | Вопрос звучит вслух, ответ распознаётся, локальная LLM разбирает его по шкале 1–5. Оценку и итоговые цифры считает код, а не модель — защита от галлюцинаций. Работает офлайн на RTX 3060 | Python · GigaAM · Silero · Qwen2.5 · LM Studio |
+| [AI Agent Router](https://github.com/konicaRu/ai_agent_router) | Правила + классификатор на локальной Qwen решают, кому отдать задачу — локальной модели, подписочному Codex или на диагностику; JSON с причиной решения, эскалации, бенчмарк точности | Python · uv · LM Studio · MCP · Kilo |
+| [F1 Predict](https://github.com/konicaRu/f1-predict) | Закрытая лига прогнозов на гонки Формулы-1: расчёт очков, CI/CD, уведомления в Telegram | React · Supabase (Postgres, Auth, RLS) · GitHub Actions |
 | [Biathlon TV](https://github.com/konicaRu/tv_program_match) · [демо](https://konicaru.github.io/tv_program_match/) | Расписание трансляций биатлона: сбор телепрограмм, автообновление дважды в день, мобильное приложение | Python · GitHub Actions · GitHub Pages · Playwright |
 | [Telegram-бот напоминаний](https://github.com/konicaRu/tg_reminder_bot) | «Завтра в 11 встреча» текстом или голосом → напоминание в нужное время; правила + LLM-fallback | Deno/TypeScript · Supabase · Groq Whisper |
 | [A3 PDF Markdown](https://github.com/konicaRu/a3_pdf_markdown) | Batch-конвертация PDF/DOCX/PPTX/XLSX в Markdown с OCR и vision-fallback для схем | Python · PySide6 · PyMuPDF · EasyOCR |
@@ -93,8 +95,3 @@
 
 </details>
 
----
-
-## Контакты
-
-📧 [dimkochetow@gmail.com](mailto:dimkochetow@gmail.com) · 💬 [Telegram](https://t.me/konica_f1) · 💼 [LinkedIn](https://www.linkedin.com/in/dimkochetov/)

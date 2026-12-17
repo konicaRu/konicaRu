@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150"
+     role="img" aria-labelledby="st-title st-desc"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
+  <title id="st-title">Стек</title>
+  <desc id="st-desc">Данные и методы: Python, pandas, scikit-learn, SQL, A/B-тесты, RFM, когорты, юнит-экономика. BI: Power BI (DAX), Grafana, Redash, DataLens, plotly. AI и агенты: RAG, Ragas, LM Studio, Qwen, Claude Code, Codex, MCP.</desc>
+
+  <rect width="1200" height="150" rx="24" fill="#0B0F19"/>
+
+  <g font-size="19" fill="#F5F7FA">
+    <g transform="translate(64 0)">
+      <rect x="0" y="34" width="4" height="84" rx="2" fill="#5EEAD4"/>
+      <text x="20" y="50" font-size="15" letter-spacing="2" fill="#9AA5B1">ДАННЫЕ И МЕТОДЫ</text>
+      <text x="20" y="82">Python · pandas · scikit-learn · SQL</text>
+      <text x="20" y="110">A/B-тесты · RFM · когорты · юнит-экономика</text>
+    </g>
+    <g transform="translate(530 0)">
+      <rect x="0" y="34" width="4" height="84" rx="2" fill="#5EEAD4"/>
+      <text x="20" y="50" font-size="15" letter-spacing="2" fill="#9AA5B1">BI И ВИЗУАЛИЗАЦИЯ</text>
+      <text x="20" y="82">Power BI (DAX) · Grafana</text>
+      <text x="20" y="110">Redash · DataLens · plotly</text>
+    </g>
+    <g transform="translate(840 0)">
+      <rect x="0" y="34" width="4" height="84" rx="2" fill="#A5B4FC"/>
+      <text x="20" y="50" font-size="15" letter-spacing="2" fill="#9AA5B1">AI И АГЕНТЫ</text>
+      <text x="20" y="82">RAG · Ragas · LM Studio / Qwen</text>
+      <text x="20" y="110">Claude Code · Codex · MCP</text>
+    </g>
+  </g>
+</svg>
